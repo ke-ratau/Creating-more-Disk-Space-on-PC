@@ -1,11 +1,11 @@
-win+R , then type %temp%
-temp
-prefetch
-[click windows] Defrag>optimize
-[click indows] cleanup>Disk Cleanup
-cmd >ipconfig/flushDNS
-R> wsreset
-%appdata%
-install ccleaner: https://www.ccleaner.com/ccleaner/download/standard
-folder>Dowloads>delete all files
-C drive: delete files you longer need, e.g videos ....
+1) win+R , then type %temp% (press entre afterwards)
+2) win + R, then type temp  (press enter afterwards)
+    prefetch
+3) [click windows] Defrag>optimize
+4) [click indows] cleanup>Disk Cleanup
+5) Win + R, then click cmd >ipconfig/flushDNS
+6) win + R> wsreset, then press entre
+7) Win + R, then type - %appdata%, then press enter
+8) install ccleaner: https://www.ccleaner.com/ccleaner/download/standard
+9) folder>Dowloads>delete all files
+10) C drive: delete files you longer need, e.g videos ....
